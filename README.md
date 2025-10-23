@@ -1,2 +1,2 @@
-# todoApp
-created this TodoApp using framework of JavaScript
+# BlogApp
+created this BlogApp using framework of JavaScript
